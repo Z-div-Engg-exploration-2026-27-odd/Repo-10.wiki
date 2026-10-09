@@ -14,4 +14,3 @@ A paper shredding machine converts sheets of paper into smaller pieces through m
 * **Cutting Shafts & Blades:** Twin counter-rotating shafts fitted with hardened interlocking steel or stainless-steel blades (e.g., AISI 304 or mild steel)
 * **Frame & Housing:** Mild steel or aluminum frames designed to handle mechanical vibration and resist structural deformation.
 * **Control & Safety:** Basic models feature simple toggle or reverse switches, while automated models integrate optical beam-break sensors and motor overload or bin-full safety cutoffs.
-*
