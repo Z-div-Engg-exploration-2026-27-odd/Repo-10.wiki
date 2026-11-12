@@ -16,6 +16,8 @@ Virtual implementation of a paper shredding machine is the process of designing 
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 02 AM" src="https://github.com/user-attachments/assets/4229536b-5ea4-4f27-b06c-7da6199075d4" />> 
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 03 AM" src="https://github.com/user-attachments/assets/bb6c8545-5861-4600-b2d0-775881b11add" />
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 03 AM (1)" src="https://github.com/user-attachments/assets/713dfcb8-ea8e-4516-8265-4ad240fae5ad" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 10 40 29 AM" src="https://github.com/user-attachments/assets/527539ab-7282-4b24-8c4b-e82acd89740f" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 10 40 30 AM" src="https://github.com/user-attachments/assets/fe2704bd-5ddb-4e38-b31f-cfe0f2d48173" />
 
 ## 6.3 3D Implementation
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 27 45 AM" src="https://github.com/user-attachments/assets/da5aea9a-b62f-4b34-9d3f-0e0874fc1518" />
