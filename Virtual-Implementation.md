@@ -34,7 +34,7 @@ Virtual implementation of a paper shredding machine is the process of designing 
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 36 34 AM" src="https://github.com/user-attachments/assets/13378daa-59ce-470f-946d-15520756bc9e" />
 ##  3D Model-View 1  <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 38 17 AM" src="https://github.com/user-attachments/assets/dcaddfcb-825f-46f7-8e58-4486945a3fee" />
 ##  3D Model - View 2  <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 39 20 AM" src="https://github.com/user-attachments/assets/675aa00a-e159-4ee5-9f23-e7dc88dddabe" />
-## 6.5 Flowchart 
+## 6.5 Flowchat 
    ## Subheading Operating Sequence
 <img width="921" height="1600" alt="WhatsApp Image 2026-11-12 at 11 50 28 AM" src="https://github.com/user-attachments/assets/bea136eb-e845-434c-83b3-49258e109638" />
 
