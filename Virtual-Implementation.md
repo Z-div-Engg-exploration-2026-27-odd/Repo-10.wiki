@@ -17,8 +17,8 @@ Virtual implementation of a paper shredding machine is the process of designing 
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 35 20 AM" src="https://github.com/user-attachments/assets/9bb74bcf-b484-4910-8a65-b3679b8dbd1e" />
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 36 02 AM" src="https://github.com/user-attachments/assets/788ded94-0d10-4f03-8a07-b9afed56ab77" />
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 36 34 AM" src="https://github.com/user-attachments/assets/13378daa-59ce-470f-946d-15520756bc9e" />
-#3D Model-View 1<img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 38 17 AM" src="https://github.com/user-attachments/assets/dcaddfcb-825f-46f7-8e58-4486945a3fee" />
-#3D Model-View 2<img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 39 20 AM" src="https://github.com/user-attachments/assets/675aa00a-e159-4ee5-9f23-e7dc88dddabe" />
+##3D Model-View 1<img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 38 17 AM" src="https://github.com/user-attachments/assets/dcaddfcb-825f-46f7-8e58-4486945a3fee" />
+##3D Model-View 2<img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 39 20 AM" src="https://github.com/user-attachments/assets/675aa00a-e159-4ee5-9f23-e7dc88dddabe" />
 
 
 
