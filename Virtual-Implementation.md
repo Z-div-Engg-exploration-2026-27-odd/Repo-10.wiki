@@ -4,6 +4,12 @@
 
 Virtual implementation of a paper shredding machine is the process of designing and simulating the machine using computer software before developing the actual physical model. It helps to understand the working principle, arrangement, and movement of different components such as the DC motor, gears, shafts, cutting blades, and paper feeding mechanism. Through virtual modelling, the machine's operation can be tested, design errors can be identified, and improvements can be made. This process saves time, reduces manufacturing costs, and helps develop an efficient and reliable paper shredding machine.
 ## 6.2 2D Sketches
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 53 AM" src="https://github.com/user-attachments/assets/8e52b213-7ba4-4ade-b0bb-ecfbfb7bd5fc" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 53 AM (1)" src="https://github.com/user-attachments/assets/dbef43f8-1b06-47b6-b2c0-a6be4cc43e46" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 57 AM" src="https://github.com/user-attachments/assets/b5f17641-b0ab-44a2-953d-3012b1ff74a4" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM" src="https://github.com/user-attachments/assets/5708c7fb-f8f8-4963-bfc0-27838ae403a3" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM" src="https://github.com/user-attachments/assets/0948112d-3def-443e-8d50-f35026caa6b3" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM (1)" src="https://github.com/user-attachments/assets/58c4356c-9c33-472c-a80f-cfb7d330bc46" />
 
 ## 6.3 3D Implementation
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 27 45 AM" src="https://github.com/user-attachments/assets/da5aea9a-b62f-4b34-9d3f-0e0874fc1518" />
