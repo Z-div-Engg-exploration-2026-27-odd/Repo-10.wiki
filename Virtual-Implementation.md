@@ -7,9 +7,15 @@ Virtual implementation of a paper shredding machine is the process of designing 
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 53 AM" src="https://github.com/user-attachments/assets/8e52b213-7ba4-4ade-b0bb-ecfbfb7bd5fc" />
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 53 AM (1)" src="https://github.com/user-attachments/assets/dbef43f8-1b06-47b6-b2c0-a6be4cc43e46" />
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 57 AM" src="https://github.com/user-attachments/assets/b5f17641-b0ab-44a2-953d-3012b1ff74a4" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 57 AM (1)" src="https://github.com/user-attachments/assets/7a7da860-c9b1-4fff-9606-97fdef757099" />
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM" src="https://github.com/user-attachments/assets/5708c7fb-f8f8-4963-bfc0-27838ae403a3" />
-<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM" src="https://github.com/user-attachments/assets/0948112d-3def-443e-8d50-f35026caa6b3" />
 <img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 38 59 AM (1)" src="https://github.com/user-attachments/assets/58c4356c-9c33-472c-a80f-cfb7d330bc46" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 00 AM" src="https://github.com/user-attachments/assets/dc42995e-3c40-4982-acb3-3f4da3610d3f" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 00 AM (1)" src="https://github.com/user-attachments/assets/96519560-7e6b-478e-99de-e641339a6438" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 01 AM" src="https://github.com/user-attachments/assets/d0ad2d6f-62c0-4a06-96bf-1290771c0636" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 02 AM" src="https://github.com/user-attachments/assets/4229536b-5ea4-4f27-b06c-7da6199075d4" />> 
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 03 AM" src="https://github.com/user-attachments/assets/bb6c8545-5861-4600-b2d0-775881b11add" />
+<img width="1552" height="1552" alt="WhatsApp Image 2026-11-12 at 9 39 03 AM (1)" src="https://github.com/user-attachments/assets/713dfcb8-ea8e-4516-8265-4ad240fae5ad" />
 
 ## 6.3 3D Implementation
 <img width="1600" height="840" alt="WhatsApp Image 2026-11-12 at 9 27 45 AM" src="https://github.com/user-attachments/assets/da5aea9a-b62f-4b34-9d3f-0e0874fc1518" />
