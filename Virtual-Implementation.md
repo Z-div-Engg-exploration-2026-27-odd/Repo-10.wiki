@@ -1,4 +1,4 @@
-#  6 Virtual Implementation
+#  06 Virtual Implementation
 
 ## 6.1 Introduction
 
